@@ -7,3 +7,6 @@ tmp/
 coverage/
 apps/api/prisma/dev.db
 infra/docker/postgres/data/
+
+# macOS
+.DS_Store
